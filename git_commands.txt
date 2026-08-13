@@ -1,0 +1,17 @@
+ 1005  python3 testing.py
+ 1006  ls
+ 1007  ls -l
+ 1008  git init
+ 1009  ls 
+ 1010  ls -l
+ 1011  ls -a
+ 1012  git status
+ 1013  ls
+ 1014  git add testing.py
+ 1015  git status
+ 1016  git commit -m "added"
+ 1017  git config --global chaudharysaloni71@gmail.com
+ 1018  git config --global salonichaudhary80
+ 1019  git config --global user.name "salonichaudhary80"
+ 1020  git config --global user.email "chaudharysaloni71@gmail.com"
+hello ........
